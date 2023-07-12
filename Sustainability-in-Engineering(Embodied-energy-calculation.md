@@ -11,5 +11,7 @@ Sustainability in Engineering(Embodied energy calculation)
 | 7 | Lead screw | | | | | 0.002 | 1 | | 0.020 | | 153 | 3.06 |
 | 8 | Small screw | | | | | 0.002 | 26 | | 0.052 | | 153 | 70965 |
 
-## 1. Alternate of Foam sheet 
-#  
+## 1. Alternative of Foam sheet 
+#  Foam sheet has more emboided energy(117MJ/Kg) than the particle board(8MJ/Kg).So instead of Foam sheet we can use Particle board because it is  environmental friendly that is made from waste residues created during the manufacturing of other wood products and it can be recycled again.
+## 2. Alternative of Nylon rod
+# Acetal
