@@ -7,5 +7,6 @@ Sustainability in Engineering(Embodied energy calculation)
 | 3 | L-clamp | | | | | 0.010 | 6 | | 0.060 | | 153 | 9.18|
 | 4 | U-clamp | | | | | | | | | | | |
 | 5 | Aluminium rod | 0.1 | | | | | | | | | | |
-| 6 | Lead screw | | | | | | 0.009 | 2 | | 0.018 | | 153 | 2.754 |
-| 7 | Small screw | | | | | | 0.002 | 26 | | 0.052 | | 153 | 7.956 | 
+| 6 | Hinges | | | | | 0.009 | 2 | | 0.018 | | 153 | 2.754 |
+| 7 | Lead screw | | | | | 0.002 | 1 | | 0.020 | | 153 | 3.06 |
+| 8 | Small screw | | | | | 0.002 | 26 | | 0.052 | | 153 | 70965 |
